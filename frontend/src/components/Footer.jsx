@@ -86,7 +86,7 @@ const Footer = () => {
     <WidthWrapper>
       <div
         ref={footerRef}
-        className="py-16 px-6 lg:px-16 w-full bg-footer-background-color xl:rounded-4xl flex flex-col gap-8 lg:gap-24"
+        className="py-5 px-6 lg:px-16 w-full bg-footer-background-color xl:rounded-4xl flex flex-col gap-6 lg:gap-18"
       >
         {/* top part */}
         <div className="flex flex-col-reverse xl:flex-row gap-4 lg:flex-row lg:justify-between items-center">
@@ -96,7 +96,7 @@ const Footer = () => {
             marketing, and cloud <br className="hidden lg:block" /> solutions that drive business
             growth and digital transformation
           </p>
-          <div data-animate className="size-20 lg:size-48 overflow-hidden">
+          <div data-animate className="size-20 lg:size-38 overflow-hidden">
             <img
               src={squarelabslogo}
               alt="squarelabs-logo"
@@ -106,10 +106,10 @@ const Footer = () => {
         </div>
 
         {/* mid part */}
-        <div className="w-full flex flex-col gap-7 max-lg:gap-6 xl:flex-row">
+        <div className="w-full flex flex-col gap-7 max-lg:gap-4 xl:flex-row">
           <div className="w-full xl:w-3/5 grid grid-cols-1 sm:grid-cols-2 gap-x-16 gap-y-6 sm:gap-5 lg:grid-cols-4 xl:grid-cols-4">
             {footerLinks.map((link) => (
-              <div data-animate key={link.title} className="flex flex-col gap-2 xl:gap-10">
+              <div data-animate key={link.title} className="flex flex-col gap-2 xl:gap-8">
                 <span className="text-2xl xl:text-3xl text-default-color font-sora">
                   {link.title}
                 </span>
@@ -127,11 +127,11 @@ const Footer = () => {
             ))}
           </div>
 
-          <div data-animate className="w-full xl:w-2/5 flex flex-col max-xl:items-center xl:items-end gap-3 xl:gap-5">
+          <div data-animate className="w-full xl:w-2/5 flex flex-col max-xl:items-center xl:items-end gap-3 xl:gap-4">
             <span className="text-2xl xl:text-3xl text-default-color font-sora">
               Follow Our Social
             </span>
-            <div className="flex flex-row gap-6 xl:gap-12">
+            <div className="flex flex-row gap-6 xl:gap-10">
               {socialLinks.map(({ name, icon: Icon, href }) => (
                 <Link key={name} to={href}>
                   <Icon className="size-6 xl:size-8 text-white" />
@@ -146,7 +146,7 @@ const Footer = () => {
           <p className="text-text-secondary-color text-base lg:text-lg">
             &copy; {new Date().getFullYear()} SquareLabs. All rights reserved.
           </p>
-          <div className="flex flex-row gap-12">
+          <div className="flex flex-row gap-10">
             <Link
               className="text-text-secondary-color text-base lg:text-lg hover:text-text-primary-color transition-all duration-200 ease-in-out"
               to="/privacy-policy"
